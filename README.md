@@ -1,11 +1,113 @@
 <div align="center">
 
-<img src="assets/holo-card.svg" alt="Mohd Ayaz - Full-Stack Developer" width="100%"/>
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · ayazzsaifi</sub></p>
+<h1>ayazzsaifi</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Building useful software and sharing the work in public.</p>
+<p><strong>● Building and sharing work in public</strong></p>
 
-<img src="assets/projects.svg" alt="Projects" width="100%"/>
-
-<img src="assets/skills.svg" alt="Skills" width="100%"/>
-
-[GitHub](https://github.com/Ayazzsaifi) · [LinkedIn](https://linkedin.com/in/mohd-ayaz-59b142253) · [Portfolio](https://my-portfolio-ten-psi-94.vercel.app/) · [Email](mailto:ayazsaifi12@gmail.com)
-
+<p><a href="https://github.com/ayazzsaifi">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/104493436?v=4" width="180" alt="ayazzsaifi GitHub avatar" />
+</td>
+</tr>
+</table>
 </div>
+
+<h2>What teams can evaluate quickly</h2>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · JavaScript · HTML · CSS</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>19 repositories · 0 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>234 contributions · 111 active days</p></td>
+</tr>
+</table>
+
+<p><sub>Building useful software and sharing the work in public.</sub></p>
+
+<h2>Proof at a glance</h2>
+
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>19</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>234</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>0</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=ayazzsaifi"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="ayazzsaifi GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&repos=ayazzsaifi%2F1fi-marketplace-assignment%2Cayazzsaifi%2FPaySplit%2Cayazzsaifi%2FTaskPlanet-App%2Cayazzsaifi%2FMy-Portfolio&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&repos=ayazzsaifi%2F1fi-marketplace-assignment%2Cayazzsaifi%2FPaySplit%2Cayazzsaifi%2FTaskPlanet-App%2Cayazzsaifi%2FMy-Portfolio&v=recruiter-projects-1&mode=dark" width="100%" alt="ayazzsaifi selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/Ayazzsaifi/1fi-marketplace-assignment">1fi-marketplace-assignment</a></h3>
+<p>A selected public project.</p>
+<p><sub>JavaScript · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/Ayazzsaifi/1fi-marketplace-assignment">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/Ayazzsaifi/PaySplit">PaySplit</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Ayazzsaifi/TaskPlanet-App">TaskPlanet-App</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/Ayazzsaifi/My-Portfolio">My-Portfolio</a></h3><p>A selected public project.</p><p><sub>JavaScript · ⭐ 0</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="ayazzsaifi technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="33%" align="center"><strong>JavaScript</strong><br /><sub>76% of public code</sub></td>
+<td width="33%" align="center"><strong>HTML</strong><br /><sub>13% of public code</sub></td>
+<td width="33%" align="center"><strong>CSS</strong><br /><sub>10% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=ayazzsaifi&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F104493436%3Fv%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="ayazzsaifi contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/ayazzsaifi">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>ayazzsaifi · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=ayazzsaifi">GitSkins</a></sub></p>
